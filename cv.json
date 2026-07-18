@@ -66,14 +66,26 @@
   ],
   "education": [
     {
-      "institution": "Universitat Cesar Vallejo",
+      "institution": "Universidad Cesar Vallejo",
       "url": "https://www.ucv.edu.pe/",
-      "area": "Ingeniero de Industrial",
-      "studyType": "Bachelor",
+      "area": "Ingeniería de Industrial",
+      "studyType": "Bachiller",
       "startDate": "2021-01-01",
-      "endDate": "2027-01-01",
-      "score": "4.0",
-      "courses": ["automatización de procesos industriales"]
+      "endDate": null,
+      "score": null,
+      "courses": ["automatización de procesos industriales"],
+      "summary": "Estudio de procesos industriales, automatización en zonas industriales, así como la implementación de seguridad y herramientas de software de trazabilidad para la mejora productiva y operativa en la industria peruana."
+    },
+    {
+      "institution": "SENATI",
+      "url": "https://www.senati.edu.pe/",
+      "area": "Técnico en Desarrollo de Sotfware",
+      "studyType": "Técnico",
+      "startDate": "2017-01-01",
+      "endDate": "2020-01-01",
+      "score": "17",
+      "courses": ["Desarrollo de UI empleando JavaScript"],
+      "summary": "Desarrollo de interfaces UI empleando JavaScript, JQuery y CSS. Empleo de Frameworks de desarrollo tales como Bootstrap, React, así como el desarrollo y mantenimiento de bases de datos SQL, MySQL. Implementación de servidores empleando Java y PHP."
     }
   ],
   "awards": [
@@ -86,10 +98,10 @@
   ],
   "certificates": [
     {
-      "name": "Certificate",
-      "date": "2021-11-07",
-      "issuer": "Company",
-      "url": "https://certificate.com"
+      "name": "First Certificate in English - B2 Cambridge  ",
+      "date": "2020-12-01",
+      "issuer": "Cambridge University",
+      "url": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/"
     }
   ],
   "publications": [
@@ -168,20 +180,19 @@
       ]
     },
     {
-      "name": "Next.js",
-      "level": "Avanzado",
-      "keywords": [
-        "Desarrollo Web",
-        "Frontend",
-        "React Framework",
-        "SSR",
-        "Static Generation"
-      ]
+      "name": "PostgreSQL",
+      "level": "Intermediate",
+      "keywords": ["ACID", "Security", "Integration", "Scalability"]
     },
     {
       "name": "React",
       "level": "Avanzado",
       "keywords": ["Desarrollo Web", "Frontend", "JavaScript Library", "UI"]
+    },
+    {
+      "name": "Supabase",
+      "level": "Intermediate",
+      "keywords": ["RLS", "Functions", "ACID"]
     }
   ],
   "languages": [
@@ -208,51 +219,25 @@
   ],
   "projects": [
     {
-      "name": "mars.codes",
+      "name": "BookwormAPI",
       "isActive": true,
-      "description": "Historia interactiva con retos de programación para viajar a Marte",
-      "highlights": ["Elige tu propia aventura", "En desarrollo"],
-      "url": "https://mars.codes"
+      "description": "API con conexión a base de datos Supabase para el almacenamiento de libros que he leido. Considero este como un fullstack project, ya que me hice cargo del fronted y backend",
+      "highlights": ["API", "Render", "Supabase", "TypeScript", "Fullstack"],
+      "url": "https://bookworm-pink.vercel.app/"
     },
     {
-      "name": "AdventJS",
+      "name": "grades-project",
       "isActive": true,
-      "description": "Retos de programación en JavaScript para cada día de diciembre hasta Navidad",
-      "highlights": [
-        "+1 millón de visitas",
-        "Multidioma",
-        "JavaScript & TypeScript"
-      ],
-      "url": "https://adventjs.dev"
+      "description": "Formulario para agregar notas de estudiantes de una academia de inglés. Una vez completa devuelve PPT con las notas registradas.",
+      "highlights": ["React", "React Hook Form", "React Router Dom"],
+      "url": "https://grades-project.vercel.app/"
     },
     {
-      "name": "Codember",
+      "name": "midudev-challenge-01",
       "isActive": true,
-      "description": "Juego interactivo de programación con retos y secretos",
-      "highlights": ["+2000 usuarios activos", "Retos para cualquier lenguaje"],
-      "url": "https://codember.dev"
-    },
-    {
-      "name": "codi.link",
-      "isActive": true,
-      "description": "Playground de código HTML, CSS y JavaScript para compartir",
-      "highlights": ["100k visitas al mes", "Desarrollado por la comunidad"],
-      "url": "https://codi.link",
-      "github": "https://github.com/midudev/codi.link"
-    },
-    {
-      "name": "Pruebas Técnicas",
-      "isActive": true,
-      "description": "Lista de pruebas técnicas de empresas para practicar programación",
-      "highlights": ["100% gratuito", "+500 soluciones de la comunidad"],
-      "url": "https://pruebastecnicas.com",
-      "github": "https://github.com/midudev/pruebas-tecnicas"
-    },
-    {
-      "name": "miduConf",
-      "description": "Conferencia de programación en streaming para la comunidad hispanohablante con charlas top",
-      "highlights": ["+15k tickets repartidos", "+50k espectadores en directo"],
-      "url": "https://miduconf.com"
+      "description": "Mi propia solución a el reto de programación propuesto por Midudev",
+      "highlights": ["React", "Tailwind", "Dummy Data"],
+      "url": "https://midudev-challenge-01.vercel.app/"
     }
   ]
 }
