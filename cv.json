@@ -1,0 +1,258 @@
+{
+  "basics": {
+    "name": "Carlos Hernán Mayo Borja",
+    "label": "Frontend Developer con 2 años de experiencia en el desarrollo de productos Web",
+    "image": "/cv-photo.jpg",
+    "email": "miduga@gmail.com",
+    "phone": "+51 956533328",
+    "url": "",
+    "summary": "Desarrollador Web con 2 años de experiencia desarrollando productos para uso de la comunidad. Me considero una persona proactiva y autodidacta, me encanta desarrollar productos útiles para las personas que resuelvan problemas reales. En mi tiempo libre me pueden encontrar leyendo acerca de GOT, jungando ajedréz o viendo una película entretenida con mi pequeño.",
+    "location": {
+      "address": "Talara, Piura - Perú",
+      "postalCode": "20801",
+      "city": "Talara, Piura",
+      "countryCode": "ES",
+      "region": "Perú"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "carlos-hernan-mayo-borja",
+        "url": "https://www.linkedin.com/in/carlos-hern%C3%A1n-mayo-borja-251560135/"
+      },
+      {
+        "network": "GitHub",
+        "username": "midudev",
+        "url": "https://github.com/midudev"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "First Languague Service (FLS)",
+      "position": "Video Remote interpreter - Over the Phone Interpreter",
+      "url": "https://firstlanguageservices.com/en/",
+      "startDate": "2025-01-01",
+      "endDate": null,
+      "summary": "Prestar servicios de interpretación médica para los hospitales y/o aseguradoras top de Estados Unidos, así mismo trabajar en los sectores aseguradoras, centroes comerciales líderes del sector, farmacias, emergencia del tipo 911 y asesoría legal.",
+      "highlights": ["Started the company"]
+    },
+    {
+      "name": "GoDaddy",
+      "position": "Customer service - Operador de ventas",
+      "url": "https://www.godaddy.com/es",
+      "startDate": "2024-01-01",
+      "endDate": "2025-01-01",
+      "summary": "Prestar servicios de asesoría de desarrollo web utilizando WordPress, así como solucionar problemas de páginas web desplegadas en los servidores de GoDaddy. Realizar ventas de dominios web, ventas de SSL, y servidores web.",
+      "highlights": ["Started the company"]
+    },
+    {
+      "name": "Sociedad Agrícola Saturno",
+      "position": "Analista de programación",
+      "url": "https://www.linkedin.com/company/sociedad-agr-cola-saturno-s-a-/",
+      "startDate": "2023-07-01",
+      "endDate": "2023-09-01",
+      "summary": "Desarrollo de proyectos de automatización con el objetivo de minimizar costos operativos, dentro de las principales tecnologías utilizadas destacan el uso de PHP, JavaScript, JQuery, React.",
+      "highlights": ["Agroindustria"]
+    },
+    {
+      "name": "Insource",
+      "position": "Desarrollador Front-end",
+      "startDate": "2023-01-01",
+      "endDate": "2023-01-01",
+      "summary": "Desarrollo de UI para negocios pequeños distribuidos en la zona comercial de Lima, Perú. Dentro de las principales tecnología empleadas se encuentran: React, React Router Dom, React Hook Form, MUI, Tailwind y Node.",
+      "highlights": ["Start-up"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universitat Cesar Vallejo",
+      "url": "https://www.ucv.edu.pe/",
+      "area": "Ingeniero de Industrial",
+      "studyType": "Bachelor",
+      "startDate": "2021-01-01",
+      "endDate": "2027-01-01",
+      "score": "4.0",
+      "courses": ["automatización de procesos industriales"]
+    }
+  ],
+  "awards": [
+    {
+      "title": "Award",
+      "date": "2014-11-01",
+      "awarder": "Company",
+      "summary": "There is no spoon."
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Certificate",
+      "date": "2021-11-07",
+      "issuer": "Company",
+      "url": "https://certificate.com"
+    }
+  ],
+  "publications": [
+    {
+      "name": "Publication",
+      "publisher": "Company",
+      "releaseDate": "2014-10-01",
+      "url": "https://publication.com",
+      "summary": "Description…"
+    }
+  ],
+  "skills": [
+    {
+      "name": "HTML",
+      "level": "Master",
+      "keywords": ["Desarrollo Web", "Frontend"]
+    },
+    {
+      "name": "CSS",
+      "level": "Master",
+      "keywords": ["Desarrollo Web", "Frontend", "Diseño Responsive"]
+    },
+    {
+      "name": "JavaScript",
+      "level": "Master",
+      "keywords": ["Desarrollo Web", "Frontend", "Backend", "Fullstack"]
+    },
+    {
+      "name": "Tailwind",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web",
+        "Frontend",
+        "CSS Framework",
+        "Diseño Responsive"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web",
+        "Frontend",
+        "Backend",
+        "JavaScript Superset"
+      ]
+    },
+    {
+      "name": "Node",
+      "level": "Avanzado",
+      "keywords": ["Desarrollo Web", "Backend", "JavaScript", "Servidor"]
+    },
+    {
+      "name": "MySQL",
+      "level": "Avanzado",
+      "keywords": [
+        "Bases de Datos",
+        "SQL",
+        "Almacenamiento de Datos",
+        "Backend"
+      ]
+    },
+    {
+      "name": "Git",
+      "level": "Avanzado",
+      "keywords": ["Control de Versiones", "Colaboración", "Código Fuente"]
+    },
+    {
+      "name": "GitHub",
+      "level": "Avanzado",
+      "keywords": [
+        "Control de Versiones",
+        "Colaboración",
+        "Código Fuente",
+        "Git"
+      ]
+    },
+    {
+      "name": "Next.js",
+      "level": "Avanzado",
+      "keywords": [
+        "Desarrollo Web",
+        "Frontend",
+        "React Framework",
+        "SSR",
+        "Static Generation"
+      ]
+    },
+    {
+      "name": "React",
+      "level": "Avanzado",
+      "keywords": ["Desarrollo Web", "Frontend", "JavaScript Library", "UI"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Spanish",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "English",
+      "fluency": "Advanced"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Wildlife",
+      "keywords": ["Ferrets", "Unicorns"]
+    }
+  ],
+  "references": [
+    {
+      "name": "Jane Doe",
+      "reference": "Reference…"
+    }
+  ],
+  "projects": [
+    {
+      "name": "mars.codes",
+      "isActive": true,
+      "description": "Historia interactiva con retos de programación para viajar a Marte",
+      "highlights": ["Elige tu propia aventura", "En desarrollo"],
+      "url": "https://mars.codes"
+    },
+    {
+      "name": "AdventJS",
+      "isActive": true,
+      "description": "Retos de programación en JavaScript para cada día de diciembre hasta Navidad",
+      "highlights": [
+        "+1 millón de visitas",
+        "Multidioma",
+        "JavaScript & TypeScript"
+      ],
+      "url": "https://adventjs.dev"
+    },
+    {
+      "name": "Codember",
+      "isActive": true,
+      "description": "Juego interactivo de programación con retos y secretos",
+      "highlights": ["+2000 usuarios activos", "Retos para cualquier lenguaje"],
+      "url": "https://codember.dev"
+    },
+    {
+      "name": "codi.link",
+      "isActive": true,
+      "description": "Playground de código HTML, CSS y JavaScript para compartir",
+      "highlights": ["100k visitas al mes", "Desarrollado por la comunidad"],
+      "url": "https://codi.link",
+      "github": "https://github.com/midudev/codi.link"
+    },
+    {
+      "name": "Pruebas Técnicas",
+      "isActive": true,
+      "description": "Lista de pruebas técnicas de empresas para practicar programación",
+      "highlights": ["100% gratuito", "+500 soluciones de la comunidad"],
+      "url": "https://pruebastecnicas.com",
+      "github": "https://github.com/midudev/pruebas-tecnicas"
+    },
+    {
+      "name": "miduConf",
+      "description": "Conferencia de programación en streaming para la comunidad hispanohablante con charlas top",
+      "highlights": ["+15k tickets repartidos", "+50k espectadores en directo"],
+      "url": "https://miduconf.com"
+    }
+  ]
+}
