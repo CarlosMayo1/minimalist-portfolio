@@ -98,10 +98,20 @@
   ],
   "certificates": [
     {
+      "name": "Microsoft Project I",
+      "startDate": "2026-4-01",
+      "endDate": "2026-05-01",
+      "issuer": "Universidad Nacional de Ingeniería",
+      "url": "https://portal.uni.edu.pe/",
+      "summary": "Certificación en el uso de la herramienta Microsoft Project para planificacón de proyectos de ingeniería, logística, tracking de actividades de personal y trazbilidad de materiales."
+    },
+    {
       "name": "First Certificate in English - B2 Cambridge  ",
-      "date": "2020-12-01",
+      "startDate": "2020-12-01",
+      "endDate": "2021-03-01",
       "issuer": "Cambridge University",
-      "url": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/"
+      "url": "https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/",
+      "summary": "Certificación de inglés nivel B2 emitido por la Universidad de Cambridge. Alto desempeño en habilidades de Speaking y Listening."
     }
   ],
   "publications": [
