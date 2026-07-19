@@ -9,9 +9,9 @@ import { education } from "@cv";
     {
       education.map(
         ({ institution, area, studyType, startDate, endDate, summary }) => {
-          const startYear = new Date(startDate).getFullYear();
+          const startYear = new Date(startDate).getUTCFullYear();
           const endYear =
-            endDate != null ? new Date(endDate).getFullYear() : "Presente";
+            endDate != null ? new Date(endDate).getUTCFullYear() : "Presente";
           const years = `${startYear} - ${endYear}`;
 
           return (

@@ -9,9 +9,9 @@ import { work } from "@cv";
     {
       work.map(
         ({ name, startDate, endDate, position, summary, highlights }) => {
-          const startYear = new Date(startDate).getFullYear();
+          const startYear = new Date(startDate).getUTCFullYear();
           const endYear =
-            endDate != null ? new Date(endDate).getFullYear() : "Presente";
+            endDate != null ? new Date(endDate).getUTCFullYear() : "Presente";
           const years = `${startYear} - ${endYear}`;
 
           return (
